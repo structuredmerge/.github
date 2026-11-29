@@ -7,6 +7,10 @@
 [![Ruby Users Forum][ruby-forum-img]][ruby-forum]
 [![Live Chat on Discord][discord-img]][discord]
 
+<!-- kettle-sponsors:shields:start -->
+<a href="#corporate-sponsorship"><img src="https://logos.galtzo.com/assets/images/sponsors/shield/healthsherpa.svg" alt="sponsor: HealthSherpa"></a> <a href="#corporate-sponsorship"><img src="https://logos.galtzo.com/assets/images/sponsors/shield/microsoft.svg" alt="compute: Microsoft"></a>
+<!-- kettle-sponsors:shields:end -->
+
 Structured Merge defines a common language for semantic merge rules, with implementations and fixtures across multiple languages.
 
 - Specification-first merge vocabulary and compatibility fixtures
@@ -36,6 +40,12 @@ Things we've heard about that are similar in some ways:
 
 Support StructuredMerge through [Open Collective][fund],
 [GitHub Sponsors][sponsor], or [Liberapay][liberapay].
+
+### Corporate Sponsorship
+
+<!-- kettle-sponsors:cards:start -->
+<a href="https://healthsherpa.com"><picture><source media="(max-width: 600px)" srcset="https://logos.galtzo.com/assets/images/sponsors/phone/healthsherpa.svg"><img src="https://logos.galtzo.com/assets/images/sponsors/healthsherpa.svg" align="top" alt="Sponsor: HealthSherpa - GitHub Sponsors"></picture></a> <a href="https://opensource.microsoft.com"><picture><source media="(max-width: 600px)" srcset="https://logos.galtzo.com/assets/images/sponsors/phone/microsoft.svg"><img src="https://logos.galtzo.com/assets/images/sponsors/microsoft.svg" align="top" alt="Sponsor: Microsoft - Azure compute resources &amp; Copilot Max"></picture></a>
+<!-- kettle-sponsors:cards:end -->
 
 ## Projects
 
