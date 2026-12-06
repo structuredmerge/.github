@@ -53,9 +53,10 @@ Support StructuredMerge through [Open Collective][fund],
 
 | Project | Description | Downloads | Current CI | Funding |
 | --- | --- | --- | --- | --- |
+| [structuredmerge](https://github.com/structuredmerge/structuredmerge) | Core Rust kernel plus alef-generated bindings and packages for every supported language. | - | [![Current][ci-core-img]][ci-core] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [structuredmerge-go](https://github.com/structuredmerge/structuredmerge-go) | Go implementation of the Structured Merge rules contract. | - | [![Current][ci-go-img]][ci-go] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [structuredmerge-python](https://github.com/structuredmerge/structuredmerge-python) | Python native layer: parser providers and developer tooling over the Structured Merge core. | - | [![Current][ci-python-img]][ci-python] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [structuredmerge-ruby](https://github.com/structuredmerge/structuredmerge-ruby) | Ruby implementation and gem workspace. | - | [![Current][ci-ruby-img]][ci-ruby] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
-| [structuredmerge-rust](https://github.com/structuredmerge/structuredmerge-rust) | Rust implementation of the Structured Merge rules contract. | - | [![Current][ci-rust-img]][ci-rust] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [structuredmerge-typescript](https://github.com/structuredmerge/structuredmerge-typescript) | TypeScript implementation of the Structured Merge rules contract. | - | [![Current][ci-typescript-img]][ci-typescript] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [structuredmerge-spec](https://github.com/structuredmerge/structuredmerge-spec) | Merge rules draft and shared specification material. | - | [![Current][ci-spec-img]][ci-spec] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [structuredmerge-fixtures](https://github.com/structuredmerge/structuredmerge-fixtures) | Cross-implementation fixture corpus. | - | [![Current][ci-fixtures-img]][ci-fixtures] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
@@ -81,10 +82,12 @@ This project is dual-licensed under [AGPL-3.0-only](https://spdx.org/licenses/AG
 [liberapay]: https://liberapay.com/pboling/donate
 [ci-go]: https://github.com/structuredmerge/structuredmerge-go/actions/workflows/current.yml
 [ci-go-img]: https://github.com/structuredmerge/structuredmerge-go/actions/workflows/current.yml/badge.svg
+[ci-core]: https://github.com/structuredmerge/structuredmerge/actions/workflows/current.yml
+[ci-core-img]: https://github.com/structuredmerge/structuredmerge/actions/workflows/current.yml/badge.svg
 [ci-ruby]: https://github.com/structuredmerge/structuredmerge-ruby/actions/workflows/current.yml
 [ci-ruby-img]: https://github.com/structuredmerge/structuredmerge-ruby/actions/workflows/current.yml/badge.svg
-[ci-rust]: https://github.com/structuredmerge/structuredmerge-rust/actions/workflows/current.yml
-[ci-rust-img]: https://github.com/structuredmerge/structuredmerge-rust/actions/workflows/current.yml/badge.svg
+[ci-python]: https://github.com/structuredmerge/structuredmerge-python/actions/workflows/current.yml
+[ci-python-img]: https://github.com/structuredmerge/structuredmerge-python/actions/workflows/current.yml/badge.svg
 [ci-typescript]: https://github.com/structuredmerge/structuredmerge-typescript/actions/workflows/current.yml
 [ci-typescript-img]: https://github.com/structuredmerge/structuredmerge-typescript/actions/workflows/current.yml/badge.svg
 [ci-spec]: https://github.com/structuredmerge/structuredmerge-spec/actions/workflows/current.yml
